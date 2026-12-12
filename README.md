@@ -11,6 +11,10 @@ The development server uses only built-in Node.js modules. To use another port,
 run `PORT=8001 npm run dev`.
 
 UI labels, metadata templates, and error messages live in `strings.js`.
+The sidebar summaries (`index`) and the highlighted phrases in the About text
+(`about.highlights`) are configured there too. A phrase is highlighted only if it
+appears word for word in `projects.json` → `person.about`. "Tools I reach for"
+is built from the project `stack` lists.
 
 The page loads the profile and project list from `projects.json`. Edit that file
 and refresh the page to see changes. Serve the site over HTTP; opening
