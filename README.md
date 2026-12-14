@@ -10,7 +10,19 @@ Open http://127.0.0.1:8000. No dependency installation is needed.
 The development server uses only built-in Node.js modules. To use another port,
 run `PORT=8001 npm run dev`.
 
-UI labels, metadata templates, and error messages live in `strings.js`.
+UI labels, metadata templates, and error messages live in `strings.js`. That
+includes the sidebar summaries (`index`), the hero copy, the skills on the
+"What I bring" table (`skills.list`), and the phrases highlighted in the About
+text (`about.highlights`, matched word for word against `projects.json`).
+
+Playground projects show a preview screenshot from
+`assets/screenshots/<project id>/preview.jpg` when the id is listed in the
+`previews` set at the top of the explorations code in `script.js`. "Play it
+here" loads the live app in place.
+
+The font is Bricolage Grotesque (SIL Open Font License), loaded from Google
+Fonts. `styles.css` defines a local fallback sized to match it, so the page does
+not jump when the web font arrives.
 
 The page loads the profile and project list from `projects.json`. Edit that file
 and refresh the page to see changes. Serve the site over HTTP; opening
