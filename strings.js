@@ -3,79 +3,79 @@ const strings = {
   title: "{name} · {role}",
   description: "Selected work by {name}, a software engineer with 10+ years building web applications across engineering, design, and education.",
   skip: "Skip to main content",
+  home: "Galia Kropach, back to the top",
+  intro: {
+    roles: "Frontend · Full-stack · AI engineer",
+    city: "Tel Aviv",
+    lead: "Architect, photographer, psychologist, and for 10+ years a frontend engineer. Now building with AI.",
+    explore: "Explore",
+    title: "Design & Build"
+  },
   sidebar: {
-    line: "An eye for structure, a feel for people.",
-    profiles: "Profiles",
-    status: "Open to new roles"
+    status: "Currently at Lega11y",
+    line: "Structure first.\nThen I build it.",
+    lineOne: "Structure first. Then I build it."
   },
   navigation: {
     label: "Sections",
-    work: "Selected work",
-    about: "About",
-    skills: "What I bring",
-    explorations: "Explorations",
-    contact: "Contact",
+    menu: "Menu",
+    close: "Close menu",
+    items: [
+      { id: "work", label: "Work", glyph: "square" },
+      { id: "about", label: "About", glyph: "column" },
+      { id: "skills", label: "What I bring", glyph: "circle" },
+      { id: "playground", label: "Playground", glyph: "arc" },
+      { id: "contact", label: "Contact", glyph: "ground" }
+    ],
     github: "GitHub",
-    linkedin: "LinkedIn",
-    email: "Email",
-    short: { work: "Work", about: "About", skills: "Skills", explorations: "Play", contact: "Contact" }
-  },
-  index: {
-    work: { title: "Built end to end", count: "{count} projects" },
-    about: { years: "years" },
-    skills: { text: "I turn messy ideas into clear, accessible products that hold up in production." },
-    explorations: { title: "Side quests", count: "{count} projects, built after hours" },
-    contact: { title: "Let’s talk", text: "Email, GitHub or LinkedIn." }
+    linkedin: "LinkedIn"
   },
   hero: {
-    lead: "Software, from first sketch",
-    tail: "to production.",
-    primary: "View selected work",
-    secondary: "About me",
-    tileTitle: "I design before I build",
-    tileText: "Interfaces that feel considered, and systems that hold up once real people use them.",
-    tileNote: "Design, build, teach",
-    statNumber: "10+",
-    statUnit: "yrs",
-    statCaption: "Shipping web applications, from large platforms to products I design end to end."
+    line1: "I design the structure.",
+    before: "Then I",
+    words: ["build", "ship", "test", "explain"],
+    after: "it.",
+    text: "10+ years turning complex product problems into clear interfaces, from large-scale platforms to co-founding Lega11y.",
+    textShort: "Architect turned engineer. 10+ years building product interfaces, now with AI. Co-founder of Lega11y.",
+    cta: "See the work",
+    teasers: ["lega11y", "ai-experience-kit"]
   },
   work: {
     title: "Selected work",
-    sub: "Three projects, shown as they really are: a working POC, the actual tool, and a live app."
+    meta: "Product · Design · Code · AI"
   },
   about: {
-    title: "From architecture to code",
+    title: "About",
     highlights: ["Architecture", "Computer Science", "accessible components", "exploring AI with children"]
   },
   skills: {
     hint: "Click a skill to put it on the table",
-    title: "What I bring to the table",
+    title: "What I bring",
     sub: "A blend of engineering depth, design sense, and teaching, so ideas turn into products people can actually use.",
     onTable: "On the table: {list}.",
-    empty: "The table is empty.",
+    empty: "The table is empty. Pick a skill to put it on.",
     list: ["Frontend engineering", "Full-stack development", "Accessibility", "Interface design", "Design systems", "Rapid prototyping", "AI-powered tools", "Data pipelines", "Teaching", "Product thinking", "Bilingual products", "Collaboration"]
   },
-  explorations: {
-    title: "Explorations",
-    sub: "Games, experiments and side quests, most of them playable right here."
+  playground: {
+    title: "Playground",
+    meta: "Games and experiments, most of them playable right here"
   },
   contact: {
     title: "Ready to build something together?",
-    sub: "Open to frontend, full-stack, AI engineering, and education roles.",
-    emailLabel: "Email",
-    email: "Send me an email",
-    githubLabel: "GitHub",
-    github: "Read the code",
-    linkedinLabel: "LinkedIn",
-    linkedin: "Connect with me",
+    meta: "Open to frontend, full-stack, AI engineering, and education roles.",
+    rows: [
+      { key: "email", label: "Email", action: "Send me an email" },
+      { key: "github", label: "GitHub", action: "Read the code" },
+      { key: "linkedin", label: "LinkedIn", action: "Connect with me" }
+    ],
     copyright: "© {year} {name}",
     top: "Back to top"
   },
   project: {
     openPoc: "Open the working POC",
     galleryLabel: "{name} screenshots",
-    previous: "Previous",
-    next: "Next",
+    previous: "Previous screenshot",
+    next: "Next screenshot",
     position: "Screenshot {current} of {total}",
     cameraNote: "This game uses your webcam to recognize dance moves. Allow camera access when prompted, or open the app in its own tab if your browser blocks it here.",
     live: "Live app",

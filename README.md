@@ -15,13 +15,14 @@ includes the sidebar summaries (`index`), the hero copy, the skills on the
 "What I bring" table (`skills.list`), and the phrases highlighted in the About
 text (`about.highlights`, matched word for word against `projects.json`).
 
-Explorations show a preview screenshot from
+Playground projects show a preview screenshot from
 `assets/screenshots/<project id>/preview.jpg` when the id is listed in the
 `previews` set at the top of the explorations code in `script.js`. "Play it
 here" loads the live app in place.
 
-The font is Figtree (SIL Open Font License, see
-`assets/fonts/Figtree-OFL.txt`).
+The font is Bricolage Grotesque (SIL Open Font License), loaded from Google
+Fonts. `styles.css` defines a local fallback sized to match it, so the page does
+not jump when the web font arrives.
 
 The page loads the profile and project list from `projects.json`. Edit that file
 and refresh the page to see changes. Serve the site over HTTP; opening
