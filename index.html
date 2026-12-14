@@ -5,105 +5,129 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title></title>
 <meta name="description" content="">
-<meta name="theme-color" content="#3f3fae">
+<meta name="theme-color" content="#2443c9">
+<link rel="preload" href="assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script src="strings.js" defer></script>
 <script src="script.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-copy="skip"></a>
+
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></symbol>
+  <symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></symbol>
+  <symbol id="i-skills" viewBox="0 0 24 24"><path d="M12 3.5l2.2 5.3 5.3 2.2-5.3 2.2L12 18.5l-2.2-5.3L4.5 11l5.3-2.2z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="5.5"/><path d="M7.5 12.5h3M9 11v3M15 11.5h.01M17 13.5h.01"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-5.5-2.5M14.5 21v-3.3c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.3 3 5.3 3.3 5.3 3.3a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.7c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.1M12 17v-3.8c0-1.6 1-2.7 2.4-2.7s2.1 1 2.1 2.7V17M12 10.5V17"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 3.5L10.5 13.5M21 3.5l-6.5 17-4-7-7-4z"/></symbol>
+</svg>
+
 <div class="shell">
   <header class="sidebar">
-    <div class="sidebar-inner">
-      <a class="brand" href="#top" id="barName"></a>
-      <p class="sidebar-role mono" id="role"></p>
-      <p class="sidebar-line" data-copy="sidebar.line"></p>
-      <ul class="social" aria-label="" data-copy-label="sidebar.socialLabel">
-        <li><a id="barGh" data-copy="navigation.github"></a></li>
-        <li><a id="barLi" data-copy="navigation.linkedin"></a></li>
-      </ul>
+    <div class="sidebar-card">
+      <div class="sidebar-top">
+        <a class="brand" href="#top" id="barName"></a>
+        <p class="sidebar-role" id="role"></p>
+        <p class="sidebar-line" data-copy="sidebar.line"></p>
+        <ul class="icon-links" aria-label="" data-copy-label="sidebar.profiles">
+          <li><a id="barGh" class="icon-link"><svg aria-hidden="true"><use href="#i-github"/></svg><span class="visually-hidden" data-copy="navigation.github"></span></a></li>
+          <li><a id="barLi" class="icon-link"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden" data-copy="navigation.linkedin"></span></a></li>
+          <li><a id="barMail" class="icon-link"><svg aria-hidden="true"><use href="#i-mail"/></svg><span class="visually-hidden" data-copy="navigation.email"></span></a></li>
+        </ul>
+      </div>
       <nav class="index" aria-label="" data-copy-label="navigation.label">
-        <ol>
-          <li data-section="work"><a href="#work"><span data-copy="navigation.work"></span><span class="num" aria-hidden="true">01</span></a><div class="index-detail" id="detailWork"></div></li>
-          <li data-section="explorations"><a href="#explorations"><span data-copy="navigation.explorations"></span><span class="num" aria-hidden="true">02</span></a><div class="index-detail" id="detailExplorations"></div></li>
-          <li data-section="about"><a href="#about"><span data-copy="navigation.about"></span><span class="num" aria-hidden="true">03</span></a><div class="index-detail" id="detailAbout"></div></li>
-          <li data-section="contact"><a href="#contact"><span data-copy="navigation.contact"></span><span class="num" aria-hidden="true">04</span></a><div class="index-detail" id="detailContact"></div></li>
-        </ol>
+        <ul>
+          <li data-section="work"><a href="#work"><span class="label" data-copy="navigation.work"></span><span class="short" data-copy="navigation.short.work"></span><span class="badge" aria-hidden="true"><svg><use href="#i-work"/></svg></span></a><div class="index-detail" id="detail-work"></div></li>
+          <li data-section="about"><a href="#about"><span class="label" data-copy="navigation.about"></span><span class="short" data-copy="navigation.short.about"></span><span class="badge" aria-hidden="true"><svg><use href="#i-about"/></svg></span></a><div class="index-detail" id="detail-about"></div></li>
+          <li data-section="skills"><a href="#skills"><span class="label" data-copy="navigation.skills"></span><span class="short" data-copy="navigation.short.skills"></span><span class="badge" aria-hidden="true"><svg><use href="#i-skills"/></svg></span></a><div class="index-detail" id="detail-skills"></div></li>
+          <li data-section="explorations"><a href="#explorations"><span class="label" data-copy="navigation.explorations"></span><span class="short" data-copy="navigation.short.explorations"></span><span class="badge" aria-hidden="true"><svg><use href="#i-play"/></svg></span></a><div class="index-detail" id="detail-explorations"></div></li>
+          <li data-section="contact"><a href="#contact"><span class="label" data-copy="navigation.contact"></span><span class="short" data-copy="navigation.short.contact"></span><span class="badge" aria-hidden="true"><svg><use href="#i-mail"/></svg></span></a><div class="index-detail" id="detail-contact"></div></li>
+        </ul>
       </nav>
+      <p class="sidebar-status"><span class="status-dot" aria-hidden="true"></span><span data-copy="sidebar.status"></span></p>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
     <section class="hero" id="top" aria-labelledby="who">
-      <p class="kicker mono" data-copy="hero.kicker"></p>
-      <h1 id="who"><span data-copy="hero.headlineLead"></span> <span class="soft" data-copy="hero.headlineTail"></span></h1>
-      <div class="hero-row">
-        <p id="bio" class="lede"></p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#work" data-copy="hero.primary"></a>
-          <a class="btn btn-ghost" href="#about" data-copy="hero.secondary"></a>
+      <div class="hero-grid">
+        <h1 id="who"><span data-copy="hero.lead"></span> <span class="soft" data-copy="hero.tail"></span></h1>
+        <div class="hero-side">
+          <p id="bio" class="hero-intro"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work"><span data-copy="hero.primary"></span><span aria-hidden="true">↓</span></a>
+            <a class="btn btn-secondary" href="#about"><span data-copy="hero.secondary"></span><span aria-hidden="true">↓</span></a>
+          </div>
         </div>
       </div>
-      <div class="pixel-panel">
-        <div class="pixels" id="pixels" aria-hidden="true"></div>
-        <div class="pixel-card">
-          <p class="pixel-card-title" data-copy="hero.cardTitle"></p>
-          <p data-copy="hero.cardText"></p>
-          <p class="mono tick"><span class="tick-mark" aria-hidden="true"></span><span data-copy="hero.cardNote"></span></p>
+      <div class="tiles">
+        <div class="tile tile-pixels">
+          <div class="pixels" id="pixels" aria-hidden="true"></div>
+          <div class="tile-card">
+            <p class="tile-title" data-copy="hero.tileTitle"></p>
+            <p data-copy="hero.tileText"></p>
+            <p class="tile-note"><span class="tile-mark" aria-hidden="true"></span><span data-copy="hero.tileNote"></span></p>
+          </div>
         </div>
-      </div>
-      <div class="status mono" aria-hidden="true">
-        <span class="status-dots"><i></i><i></i><i></i></span>
-        <span data-copy="hero.status"></span>
-        <span class="status-ready"><i></i><span data-copy="hero.ready"></span></span>
+        <div class="tile tile-orange">
+          <p class="stat"><span class="stat-num" data-copy="hero.statNumber"></span><span class="stat-unit" data-copy="hero.statUnit"></span></p>
+          <svg class="pulse" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 44 H280 c8 0 8-4 9-14 c1-14 4-22 10-22 c7 0 8 8 8 22 v24 c0 8 3 12 8 12 c6 0 8-4 8-12 v-8 c0-6 3-9 7-9 c5 0 6 3 7 7 H400"/></svg>
+          <p class="stat-caption" data-copy="hero.statCaption"></p>
+        </div>
       </div>
     </section>
 
     <section class="section" id="work" aria-labelledby="workTitle">
-      <div class="section-head">
-        <p class="eyebrow mono"><span aria-hidden="true">01 · </span><span data-copy="navigation.work"></span></p>
-        <h2 id="workTitle" data-copy="selectedWork"></h2>
-        <p class="section-sub" data-copy="workNote"></p>
-      </div>
+      <h2 id="workTitle" data-copy="work.title"></h2>
+      <p class="section-sub" data-copy="work.sub"></p>
       <div id="plates" class="plates"></div>
     </section>
 
-    <section class="section" id="explorations" aria-labelledby="otherTitle">
-      <div class="section-head">
-        <p class="eyebrow mono"><span aria-hidden="true">02 · </span><span data-copy="navigation.explorations"></span></p>
-        <h2 id="otherTitle" data-copy="otherWork"></h2>
-        <p class="section-sub" data-copy="otherNote"></p>
-      </div>
-      <div id="otherProjects" class="explorations"></div>
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <h2 id="aboutTitle"><span data-copy="about.title"></span> <svg class="title-icon" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></h2>
+      <div id="intro" class="about-text"></div>
     </section>
 
-    <section class="section about" id="about" aria-labelledby="aboutTitle">
-      <div class="section-head">
-        <p class="eyebrow mono"><span aria-hidden="true">03 · </span><span data-copy="about.label"></span></p>
-        <h2 id="aboutTitle" data-copy="about.heading"></h2>
+    <section class="section skills" id="skills" aria-labelledby="skillsTitle">
+      <p class="table-hint" data-copy="skills.hint"></p>
+      <div class="table-scene" aria-hidden="true">
+        <svg class="plant" viewBox="0 0 40 52"><path class="leaf" d="M20 30 C20 20 14 14 6 14 C6 22 12 28 20 30Z"/><path class="leaf" d="M20 30 C20 18 26 10 34 10 C34 20 28 28 20 30Z"/><path class="pot" d="M8 30 H32 L29 50 H11Z"/></svg>
+        <ul class="on-table" id="onTable"></ul>
+        <svg class="cup" viewBox="0 0 48 44"><path d="M8 16 H34 V32 a8 8 0 0 1 -8 8 H16 a8 8 0 0 1 -8 -8Z"/><path d="M34 20 h4 a5 5 0 0 1 0 10 h-4"/><path class="steam" d="M17 4 c-2 3 2 5 0 8 M24 3 c-2 3 2 5 0 8"/></svg>
+        <div class="table-top"></div>
+        <div class="table-leg left"></div>
+        <div class="table-leg right"></div>
       </div>
-      <div id="intro" class="about-text"></div>
-      <div class="toolbox">
-        <h3 class="mono toolbox-title" data-copy="about.tools"></h3>
-        <ul id="tools" class="chips"></ul>
-      </div>
+      <h2 id="skillsTitle" data-copy="skills.title"></h2>
+      <p class="section-sub center" data-copy="skills.sub"></p>
+      <ul class="skill-chips" id="skillChips"></ul>
+      <p class="visually-hidden" aria-live="polite" id="tableStatus"></p>
+    </section>
+
+    <section class="section" id="explorations" aria-labelledby="otherTitle">
+      <h2 id="otherTitle" data-copy="explorations.title"></h2>
+      <p class="section-sub" data-copy="explorations.sub"></p>
+      <div id="otherProjects" class="play-grid"></div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contactTitle">
-      <div class="moon" aria-hidden="true"></div>
-      <h2 id="contactTitle" data-copy="footer.heading"></h2>
-      <p class="section-sub" data-copy="footer.message"></p>
+      <span class="contact-icon" aria-hidden="true"><svg><use href="#i-plane"/></svg></span>
+      <h2 id="contactTitle" data-copy="contact.title"></h2>
+      <p class="section-sub center" data-copy="contact.sub"></p>
       <ul class="contact-rows">
-        <li><a id="mailto"><span data-copy="footer.emailLabel"></span><span data-copy="footer.contact"></span></a></li>
-        <li><a id="footGh"><span data-copy="footer.githubLabel"></span><span data-copy="footer.github"></span></a></li>
-        <li><a id="footLi"><span data-copy="footer.linkedinLabel"></span><span data-copy="footer.linkedin"></span></a></li>
+        <li><a id="mailto"><span class="row-label"><span class="row-icon" aria-hidden="true"><svg><use href="#i-mail"/></svg></span><span data-copy="contact.emailLabel"></span></span><span class="row-action"><span data-copy="contact.email"></span> <span aria-hidden="true">↗</span></span></a></li>
+        <li><a id="footGh"><span class="row-label"><span class="row-icon" aria-hidden="true"><svg><use href="#i-github"/></svg></span><span data-copy="contact.githubLabel"></span></span><span class="row-action"><span data-copy="contact.github"></span> <span aria-hidden="true">↗</span></span></a></li>
+        <li><a id="footLi"><span class="row-label"><span class="row-icon" aria-hidden="true"><svg><use href="#i-linkedin"/></svg></span><span data-copy="contact.linkedinLabel"></span></span><span class="row-action"><span data-copy="contact.linkedin"></span> <span aria-hidden="true">↗</span></span></a></li>
       </ul>
+      <footer class="foot">
+        <p id="footSmall"></p>
+        <a href="#top"><span data-copy="contact.top"></span> <span aria-hidden="true">↑</span></a>
+      </footer>
     </section>
-
-    <footer class="foot mono">
-      <span id="footSmall"></span>
-      <a href="#top" data-copy="footer.top"></a>
-    </footer>
   </main>
 </div>
 </body>

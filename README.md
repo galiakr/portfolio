@@ -10,11 +10,18 @@ Open http://127.0.0.1:8000. No dependency installation is needed.
 The development server uses only built-in Node.js modules. To use another port,
 run `PORT=8001 npm run dev`.
 
-UI labels, metadata templates, and error messages live in `strings.js`.
-The sidebar summaries (`index`) and the highlighted phrases in the About text
-(`about.highlights`) are configured there too. A phrase is highlighted only if it
-appears word for word in `projects.json` → `person.about`. "Tools I reach for"
-is built from the project `stack` lists.
+UI labels, metadata templates, and error messages live in `strings.js`. That
+includes the sidebar summaries (`index`), the hero copy, the skills on the
+"What I bring" table (`skills.list`), and the phrases highlighted in the About
+text (`about.highlights`, matched word for word against `projects.json`).
+
+Explorations show a preview screenshot from
+`assets/screenshots/<project id>/preview.jpg` when the id is listed in the
+`previews` set at the top of the explorations code in `script.js`. "Play it
+here" loads the live app in place.
+
+The font is Figtree (SIL Open Font License, see
+`assets/fonts/Figtree-OFL.txt`).
 
 The page loads the profile and project list from `projects.json`. Edit that file
 and refresh the page to see changes. Serve the site over HTTP; opening
