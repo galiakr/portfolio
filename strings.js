@@ -4,15 +4,14 @@ const strings = {
   description: "Selected work by {name}, a software engineer with 10+ years building web applications across engineering, design, and education.",
   skip: "Skip to main content",
   home: "Galia Kropach, back to the top",
+  replayIntro: "Replay intro",
   intro: {
     roles: "Frontend · Full-stack · AI engineer",
-    city: "Tel Aviv",
     lead: "Architect, photographer, psychologist, and for 10+ years a frontend engineer. Now building with AI.",
     explore: "Explore",
     title: "Design & Build"
   },
   sidebar: {
-    status: "Currently at Lega11y",
     line: "Structure first.\nThen I build it.",
     lineOne: "Structure first. Then I build it."
   },

@@ -198,6 +198,7 @@ function setIntroOpen(open) {
 function finishIntro() {
   try { sessionStorage.setItem('introSeen', '1'); } catch {}
   setIntroOpen(false);
+  scrollTo({ top: 0, behavior: 'instant' });
 }
 
 function explore() {
@@ -229,6 +230,9 @@ function explore() {
 
 function initIntro() {
   if (!root.classList.contains('intro-open')) { setIntroOpen(false); return false; }
+  /* A reload must not leave the page scrolled down behind the intro. */
+  history.scrollRestoration = 'manual';
+  scrollTo({ top: 0, behavior: 'instant' });
   setIntroOpen(true);
   introPhysics.build();
   placeIntroStage();
@@ -239,6 +243,12 @@ function initIntro() {
   wide.addEventListener('change', () => { if (!wide.matches && !intro.hidden) finishIntro(); });
   return true;
 }
+
+/* Temporary: replay the intro by clearing its flag and reloading without a section hash. */
+document.getElementById('replayIntro').addEventListener('click', () => {
+  try { sessionStorage.removeItem('introSeen'); } catch {}
+  location.replace(location.pathname + location.search);
+});
 
 /* The skip link also closes the intro, without animation. */
 document.getElementById('skip').addEventListener('click', event => {
@@ -478,7 +488,7 @@ function exploration(project, index) {
   return `<article class="play-card${shot ? ' has-shot' : ''}" id="x-${id}" aria-labelledby="xt-${id}">
     <div class="play-panel panel-${panelColors[index % panelColors.length]}">
       ${shot ? `<img class="play-shot" src="assets/screenshots/${id}/preview.jpg" alt="${esc(format(strings.project.previewAlt, project))}" width="1280" height="800" loading="lazy">` : `<div class="play-art" aria-hidden="true"><span class="shape-chip c1"></span><span class="shape-chip c2"></span><span class="shape-chip c3"></span></div>`}
-      ${playable ? `<button type="button" class="play-btn" aria-expanded="false" aria-controls="xf-${id}" data-src="${esc(project.embed)}" data-title="${esc(format(strings.project.frameTitle, project))}"${project.requiresCamera ? ' data-camera' : ''}><span class="play-icon" aria-hidden="true"></span><span class="play-label">${esc(strings.project.play)}</span><span class="visually-hidden">: ${esc(project.name)}</span></button>` : `<span class="soon-pill">${esc(strings.project.comingSoon)}</span>`}
+      ${playable ? `<button type="button" class="play-btn" aria-expanded="false" aria-controls="xf-${id}" data-src="${esc(project.embed)}" data-title="${esc(format(strings.project.frameTitle, project))}"${project.requiresCamera ? ' data-camera' : ''}><span class="play-label">${esc(strings.project.play)}</span><span class="visually-hidden">: ${esc(project.name)}</span><span class="btn-badge" aria-hidden="true"><span class="play-icon"></span></span></button>` : `<span class="soon-pill">${esc(strings.project.comingSoon)}<span class="btn-badge" aria-hidden="true"><span class="soon-icon"></span></span></span>`}
       <div class="play-frame" id="xf-${id}" hidden></div>
     </div>
     <div class="card-body">
@@ -554,8 +564,12 @@ function wireSkills() {
   chips.innerHTML = strings.skills.list.map(skill => `<li><button type="button" class="skill" aria-pressed="false">${esc(skill)}</button></li>`).join('');
   status.textContent = strings.skills.empty;
   const sync = () => {
-    const placed = [...chips.querySelectorAll('[aria-pressed="true"]')].map(button => button.textContent);
-    table.innerHTML = placed.map((skill, i) => `<li class="tone-${tones[i % tones.length]}">${esc(skill)}</li>`).join('');
+    /* Each placed skill gets one colour, used both on the table and in its chip's square. */
+    const pressed = [...chips.querySelectorAll('[aria-pressed="true"]')];
+    chips.querySelectorAll('.skill').forEach(button => button.removeAttribute('data-tone'));
+    pressed.forEach((button, i) => { button.dataset.tone = tones[i % tones.length]; });
+    const placed = pressed.map(button => button.textContent);
+    table.innerHTML = pressed.map(button => `<li class="tone-${button.dataset.tone}">${esc(button.textContent)}</li>`).join('');
     status.textContent = placed.length ? format(strings.skills.onTable, { list: placed.join(', ') }) : strings.skills.empty;
   };
   chips.addEventListener('click', event => {
