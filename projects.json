@@ -1,15 +1,15 @@
 {
   "person": {
     "name": "Galia Kropach",
-    "role": "Software · Design · Education",
-    "intro": "I’m Galia, a software engineer with 10+ years shipping web applications, from large-scale platforms to products I design and build end to end. I bring a designer’s eye to the interface and an engineer’s care to what makes it work.",
+    "role": "Frontend & AI engineer",
+    "intro": "I’m Galia, a software engineer with 10+ years of shipping web applications, from large platforms to small products I design and build end to end. My favorite part is when a messy problem turns into a screen that just makes sense.",
     "email": "galiakr@gmail.com",
     "github": "https://github.com/galiakr",
     "linkedin": "https://linkedin.com/in/galiakr",
     "about": [
-      "I studied Architecture and Visual Communication before Computer Science and Psychology. That path still shapes my work: how a system is structured, how an interface feels, and how people actually use it.",
-      "I work across frontend and full-stack development, with a focus on precise interfaces, accessible components, and the details that hold up in production. My projects range from internal tools and compliance software to playful ways for children to explore mathematics and AI.",
-      "Alongside building, I speak about exploring AI with children and create tools that help families learn together. I’m interested in work where engineering, design, and learning meet, and in teams that care about turning a good idea into something useful."
+      "I studied Architecture and Visual Communication, worked as a photographer for a while, and then got a bachelor’s degree in Computer Science and Psychology. It looks like I couldn’t make up my mind. Really, I was collecting tools: structure from architecture, framing from photography, and from psychology, a healthy respect for how people actually use things.",
+      "For more than ten years I’ve built frontends and full-stack products, eight of them at Wix, where my last team built custom features for VIP merchants, from the first sketch to delivery. I care about precise interfaces, accessible components, and the details that still hold up in production on a Monday morning.",
+      "Today I’m co-founding Lega11y and building with AI every day. I also teach coding to kids and speak about exploring AI with children. They ask the hardest questions, and they never accept “because” as an answer."
     ]
   },
   "projects": [
@@ -18,11 +18,7 @@
       "name": "Lega11y",
       "tagline": "Compliance firewall & paper trail audit",
       "description": "Lega11y scans websites for accessibility, privacy, security, and copyright issues, mapping each finding to the laws it touches in Israel, the EU, or the US. The focus is the paper trail: evidence that you knew about an issue and acted on it.",
-      "stack": [
-        "Next.js",
-        "Supabase",
-        "AWS"
-      ],
+      "stack": ["Next.js", "Supabase", "AWS"],
       "live": "https://lega11y.vercel.app/",
       "repo": "",
       "role": "Co-founder · Development",
@@ -47,10 +43,7 @@
       "name": "CFP Manager",
       "tagline": "Internal operations tool for GetOnStage",
       "description": "GetOnStage lists open calls for speakers. Keeping that list current by hand doesn’t scale: public sources use different formats and overlap. I built a local-only, single-user tool that pulls from six sources, normalizes the data into one schema, and detects duplicates against the existing database. It asks for human review only where judgment is needed, and every change goes through a dry-run diff before anything is written.",
-      "stack": [
-        "React",
-        "Node.js"
-      ],
+      "stack": ["React", "Node.js"],
       "live": "",
       "repo": "",
       "role": "Design and build",
@@ -97,14 +90,8 @@
       "id": "math-kingdom",
       "name": "Math Kingdom",
       "tagline": "Mathematics for children",
-      "description": "A bilingual English and Hebrew math adventure for curious kids aged 8+. Explore an illustrated kingdom through playable adventures in infinity, primes, fractals, probability, Fibonacci, topology, and graph theory, with a journal that records discoveries and progress.",
-      "stack": [
-        "React",
-        "TypeScript",
-        "Vite",
-        "i18next",
-        "Tone.js"
-      ],
+      "description": "A math adventure for curious kids aged 8+. Explore an illustrated kingdom through playable adventures in infinity, primes, fractals, probability, Fibonacci, topology, and graph theory, with a journal that records discoveries and progress.",
+      "stack": ["React", "TypeScript", "Vite", "i18next", "Tone.js"],
       "live": "https://galiakr.github.io/math-kingdom/",
       "repo": "https://github.com/galiakr/math-kingdom",
       "role": "Design and build",
@@ -115,10 +102,7 @@
       "name": "First Rule",
       "tagline": "Civics for children · Coming soon",
       "description": "A village with no rules, and the children who have to write them. A game about how democratic processes come about. Coming soon.",
-      "stack": [
-        "React",
-        "TypeScript"
-      ],
+      "stack": ["React", "TypeScript"],
       "live": "",
       "repo": "",
       "role": "Design and build",
@@ -127,15 +111,9 @@
     {
       "id": "world-cup-galaxy",
       "name": "World Cup Galaxy",
-      "tagline": "A fun bilingual World Cup app for kids",
+      "tagline": "The World Cup, built for kids",
       "description": "A bilingual Hebrew and English World Cup app for children, with match data, quizzes, score predictions, and a sticker album. Built for kids to explore independently or with their parents, with support for multiple player profiles on a shared device.",
-      "stack": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Supabase",
-        "Zustand"
-      ],
+      "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Zustand"],
       "live": "https://world-cup-galaxy.vercel.app/",
       "repo": "https://github.com/galiakr/world-cup-galaxy",
       "role": "Design and build",
@@ -146,11 +124,7 @@
       "name": "8 Queens",
       "tagline": "A chessboard logic puzzle",
       "description": "Place eight queens on a chessboard so that no two share a row, column, or diagonal. A puzzle about patterns, constraints, and finding a solution.",
-      "stack": [
-        "React",
-        "TypeScript",
-        "Vite"
-      ],
+      "stack": ["React", "TypeScript", "Vite"],
       "live": "https://galiakr.github.io/8queens/",
       "repo": "https://github.com/galiakr/8queens",
       "role": "Design and build",
@@ -161,11 +135,7 @@
       "name": "AI Experience Kit",
       "tagline": "Hands-on AI learning for parents and kids",
       "description": "A bilingual English and Hebrew kit for exploring AI together. Three browser mini-games cover AI detection, training a classifier, and building prompts, alongside 11 guided activities families can try together.",
-      "stack": [
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
+      "stack": ["JavaScript", "HTML", "CSS"],
       "live": "https://galiakr.github.io/ai-experience-starter-kit/",
       "repo": "https://github.com/galiakr/ai-experience-starter-kit",
       "role": "Design and build",
