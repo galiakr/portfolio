@@ -346,7 +346,7 @@ html.intro-open .intro {
   letter-spacing: 0.01em;
 }
 .intro-roles li + li::before {
-  content: '\00b7' / '';
+  content: '|' / '';
   margin: 0 0.45em;
 }
 .intro-lead {
@@ -1092,16 +1092,10 @@ main > section {
   height: 3px;
   background: var(--ink);
 }
-.bring-sub {
-  font-size: 20px;
-  line-height: 1.45;
-  color: var(--muted);
-}
 .skill-chips {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 22px;
 }
 /* Skills: rounded rectangles with an empty slot that fills when the skill is on the table. */
 .skill {
@@ -1616,6 +1610,10 @@ main > section {
     line-height: 1.4;
     color: var(--ink);
   }
+  /* A long role wraps into even lines instead of leaving one word behind. */
+  .roles-stack li {
+    text-wrap: balance;
+  }
   .hero-title {
     font-size: clamp(38px, 10.9vw, 64px);
     line-height: 1.02;
@@ -1698,6 +1696,18 @@ main > section {
   }
   .bring {
     grid-template-columns: minmax(0, 1fr);
+    row-gap: 20px;
+  }
+  /* On mobile the status line sits above the table, so the result is in view while picking. */
+  .bring-text {
+    display: contents;
+  }
+  .table-status {
+    order: -1;
+    margin-top: 0;
+  }
+  .skill-chips {
+    margin-top: 16px;
   }
   .table-scene {
     min-height: 220px;

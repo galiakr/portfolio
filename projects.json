@@ -101,7 +101,7 @@
       "id": "first-rule",
       "name": "First Rule",
       "tagline": "Civics for children · Coming soon",
-      "description": "A village with no rules, and the children who have to write them. A game about how democratic processes come about. Coming soon.",
+      "description": "A village with no rules, and the children who have to write them. A game about how democratic processes come about.",
       "stack": ["React", "TypeScript"],
       "live": "",
       "repo": "",

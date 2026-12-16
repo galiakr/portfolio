@@ -7,7 +7,7 @@ const strings = {
   home: 'Galia Kropach, back to the top',
   replayIntro: 'Replay intro',
   intro: {
-    roles: ['Frontend', 'Fullstack', 'AI engineer'],
+    roles: ['Software Developer', 'Bridging Tech, Design & Education'],
     lead: 'I studied architecture, worked as a photographer, and got a degree in computer science and psychology. Then I spent 10+ years building frontends, which, conveniently, uses all of it.',
     explore: 'Explore',
     title: 'Design & Build',
@@ -42,7 +42,6 @@ const strings = {
   },
   work: {
     title: 'Selected work',
-    meta: 'Product · Design · Code · AI',
   },
   about: {
     title: 'About',
@@ -54,9 +53,8 @@ const strings = {
     ],
   },
   skills: {
-    hint: 'Click a skill to put it on the table',
+    hint: 'Pick what your team needs. Click a skill to put it on the table.',
     title: 'What I bring',
-    sub: 'Each of these shows up somewhere in the work above. Pick what your team needs.',
     onTable: 'On the table: {list}.',
     empty: 'Nothing on the table yet. Pick a skill, any skill.',
     list: [
@@ -78,7 +76,7 @@ const strings = {
   },
   contact: {
     title: 'Got something that needs building?',
-    meta: "I'm looking for frontend, fullstack, design, product or AI engineering roles.",
+    meta: "Looking for a team where design, code and AI meet. Let's talk.",
     rows: [
       { key: 'email', label: 'Email', action: 'Send me an email' },
       { key: 'github', label: 'GitHub', action: 'Read the code' },
