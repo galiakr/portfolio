@@ -2,12 +2,12 @@ const strings = {
   language: 'en',
   title: '{name} · {role}',
   description:
-    'Selected work by {name}, a frontend and full-stack engineer with 10+ years of building web applications, now building with AI.',
+    'Selected work by {name}, a frontend and fullstack engineer with 10+ years of building web applications, now building with AI.',
   skip: 'Skip to main content',
   home: 'Galia Kropach, back to the top',
   replayIntro: 'Replay intro',
   intro: {
-    roles: ['Frontend', 'Full-stack', 'AI engineer'],
+    roles: ['Frontend', 'Fullstack', 'AI engineer'],
     lead: 'I studied architecture, worked as a photographer, and got a degree in computer science and psychology. Then I spent 10+ years building frontends, which, conveniently, uses all of it.',
     explore: 'Explore',
     title: 'Design & Build',
@@ -78,7 +78,7 @@ const strings = {
   },
   contact: {
     title: 'Got something that needs building?',
-    meta: "I'm looking for frontend, full-stack, design, product or AI engineering roles.",
+    meta: "I'm looking for frontend, fullstack, design, product or AI engineering roles.",
     rows: [
       { key: 'email', label: 'Email', action: 'Send me an email' },
       { key: 'github', label: 'GitHub', action: 'Read the code' },
