@@ -621,7 +621,6 @@ fetch('./projects.json', { cache: 'no-cache' })
     document.title = format(strings.title, me);
     document.querySelector('meta[name="description"]').content = format(strings.description, me);
     document.getElementById('bio').textContent = me.intro;
-    document.getElementById('aboutMeta').textContent = me.role;
     document.getElementById('aboutText').replaceChildren(...(me.about || []).map(highlighted));
     document.getElementById('footSmall').textContent = format(strings.contact.copyright, { year: new Date().getFullYear(), name: me.name });
     profiles(me);
