@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Galia Kropach logo">
+  <circle cx="50" cy="50" r="50" fill="#DCE7E2"/>
+  <rect x="25" y="45" width="27" height="31" fill="#2E5E6E"/>
+  <rect x="46" y="26" width="7" height="50" fill="#17323A"/>
+  <path d="M53 76 A24 24 0 0 1 77 52 L77 76 Z" fill="#C8553D"/>
+  <circle cx="66" cy="38" r="9" fill="#E0A458"/>
+  <rect x="17" y="76" width="66" height="3" fill="#17323A"/>
+</svg>

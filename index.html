@@ -9,6 +9,16 @@
       content="Selected work by Galia Kropach, a software engineer with 10+ years building web applications across engineering, design, and education."
     />
     <meta name="theme-color" content="#2E5E6E" />
+    <link rel="icon" href="assets/logo/favicon.ico" sizes="32x32" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="assets/logo/galia-logo-small.svg"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="assets/logo/galia-logo-192.png"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -42,8 +52,8 @@
     <section class="intro" id="intro" aria-labelledby="introTitle">
       <div class="intro-content">
         <div class="intro-bar">
-          <p class="logo logo-ink">galia.</p>
-          <p class="intro-roles" data-copy="intro.roles"></p>
+          <p class="logo logo-ink"><img class="logo-mark" src="assets/logo/galia-logo-dark.svg" alt="" width="40" height="40" /><span>galia.</span></p>
+          <ul class="roles intro-roles" data-roles></ul>
         </div>
         <p class="intro-lead" data-copy="intro.lead"></p>
         <button type="button" class="btn btn-ochre" id="explore">
@@ -59,7 +69,7 @@
       <header class="sidebar" id="sidebar">
         <div class="side-card">
           <a class="logo logo-light" href="#top"
-            ><span aria-hidden="true">galia.</span
+            ><img class="logo-mark" src="assets/logo/galia-logo.svg" alt="" width="40" height="40" /><span aria-hidden="true">galia.</span
             ><span class="visually-hidden" data-copy="home"></span
           ></a>
           <p class="side-line" data-copy="sidebar.line"></p>
@@ -76,10 +86,13 @@
       </header>
 
       <header class="topbar">
-        <a class="logo logo-ink" href="#top"
-          ><span aria-hidden="true">galia.</span
-          ><span class="visually-hidden" data-copy="home"></span
-        ></a>
+        <div class="brand">
+          <a class="logo logo-ink" href="#top"
+            ><img class="logo-mark" src="assets/logo/galia-logo-dark.svg" alt="" width="40" height="40" /><span aria-hidden="true">galia.</span
+            ><span class="visually-hidden" data-copy="home"></span
+          ></a>
+          <ul class="roles roles-stack" data-roles></ul>
+        </div>
         <button
           type="button"
           class="menu-btn"
@@ -87,7 +100,10 @@
           aria-haspopup="dialog"
           aria-controls="menu"
         >
-          <span data-copy="navigation.menu"></span>
+          <span data-copy="navigation.menu"></span
+          ><span class="btn-badge" aria-hidden="true"
+            ><span class="menu-icon"></span
+          ></span>
         </button>
       </header>
 
@@ -96,7 +112,6 @@
           <div class="ground-mobile" aria-hidden="true">
             <div class="stage stage-mobile" id="mobileStage"></div>
           </div>
-          <p class="hero-roles" data-copy="intro.roles"></p>
           <h1 class="hero-title" id="heroTitle" tabindex="-1">
             <span class="line" data-copy="hero.line1"></span>
             <span class="line"
@@ -110,10 +125,6 @@
           </h1>
           <p class="hero-text hero-text-wide" data-copy="hero.text"></p>
           <p class="hero-text hero-text-narrow" data-copy="hero.textShort"></p>
-          <a class="btn btn-ink hero-cta" href="#work"
-            ><span data-copy="hero.cta"></span>
-            <span class="btn-badge" aria-hidden="true">→</span></a
-          >
           <ul class="teasers" id="teasers"></ul>
         </section>
 

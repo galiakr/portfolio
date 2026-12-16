@@ -12,6 +12,7 @@ const httpsUrl = value => {
 document.documentElement.lang = strings.language;
 document.querySelectorAll('[data-copy]').forEach(element => { element.textContent = lookup(element.dataset.copy); });
 document.querySelectorAll('[data-copy-label]').forEach(element => { element.setAttribute('aria-label', lookup(element.dataset.copyLabel)); });
+document.querySelectorAll('[data-roles]').forEach(list => { list.innerHTML = strings.intro.roles.map(role => `<li>${esc(role)}</li>`).join(''); });
 
 /* ---------- The elevation: four shapes standing on a ground line ---------- */
 
@@ -314,7 +315,7 @@ function buildNav() {
     list.innerHTML = items;
     list.querySelectorAll('li').forEach((li, i) => li.style.setProperty('--i', i));
   });
-  document.querySelectorAll('[data-mini]').forEach(stage => buildShapes(stage, compositions.mini, stage.closest('.sheet') ? 0.8 : 1));
+  document.querySelectorAll('[data-mini]').forEach(stage => buildShapes(stage, compositions.mini, stage.closest('.sheet') ? 0.5 : 1));
 }
 
 function wireSpy() {
@@ -372,7 +373,7 @@ function wireMenu() {
 
 /* Sidebar links move focus to the section heading as well as scrolling. */
 function wireSectionLinks() {
-  document.querySelectorAll('.sidebar a[href^="#"], .hero-cta, .foot a[href="#top"]').forEach(link => link.addEventListener('click', event => {
+  document.querySelectorAll('.sidebar a[href^="#"], .foot a[href="#top"]').forEach(link => link.addEventListener('click', event => {
     const target = document.getElementById(link.hash.slice(1));
     if (!target) return;
     event.preventDefault();
