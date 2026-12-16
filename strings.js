@@ -7,14 +7,14 @@ const strings = {
   home: 'Galia Kropach, back to the top',
   replayIntro: 'Replay intro',
   intro: {
-    roles: 'Frontend · Full-stack · AI engineer',
+    roles: ['Frontend', 'Full-stack', 'AI engineer'],
     lead: 'I studied architecture, worked as a photographer, and got a degree in computer science and psychology. Then I spent 10+ years building frontends, which, conveniently, uses all of it.',
     explore: 'Explore',
     title: 'Design & Build',
   },
   sidebar: {
-    line: 'Structure first.\nThen I build it.',
-    lineOne: 'Structure first. Then I build it.',
+    line: 'Plan it like a building \nShip it like software',
+    lineOne: 'Plan it like a building \nShip it like software',
   },
   navigation: {
     label: 'Sections',
@@ -35,10 +35,9 @@ const strings = {
     before: 'Then I',
     words: ['build', 'ship', 'test', 'explain'],
     after: 'it.',
-    text: '10+ years of turning messy product problems into clear interfaces, from eight years at Wix to co-founding Lega11y.',
+    text: '10+ years of turning messy product problems into clear interfaces, from big platforms to products I design and build end to end.',
     textShort:
-      '10+ years of building product interfaces, eight of them at Wix. Now co-founding Lega11y and building with AI.',
-    cta: 'See the work',
+      '10+ years of building product interfaces. Now co-founding Lega11y and building with AI.',
     teasers: ['lega11y', 'ai-experience-kit'],
   },
   work: {
