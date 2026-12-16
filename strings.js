@@ -7,7 +7,7 @@ const strings = {
   home: 'Galia Kropach, back to the top',
   replayIntro: 'Replay intro',
   intro: {
-    roles: ['Frontend', 'Full-stack', 'AI engineer'],
+    roles: ['Frontend', 'Fullstack', 'AI engineer'],
     lead: 'I studied architecture, worked as a photographer, and got a degree in computer science and psychology. Then I spent 10+ years building frontends, which, conveniently, uses all of it.',
     explore: 'Explore',
     title: 'Design & Build',
